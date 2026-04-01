@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.csv
+!examples/example_output.csv
+*.fa.gz
+*.fasta.gz
+*.gtf
+*.gtf.gz
+.DS_Store

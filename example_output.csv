@@ -1,0 +1,5 @@
+guide,pam,position,strand,gc_percent,has_poly_t,longest_homopolymer,score,passed_basic_filters
+ATGCGTACGTACGTACGTAC,GGG,0,+,50.0,False,1,60,True
+GTACGTACGTACGATCGATC,CGG,3,-,50.0,False,1,60,True
+TTACGATCGTACGTACGTAC,CGG,23,+,45.0,False,2,60,True
+GATCGATCGTACGTACGTAC,AGG,45,+,50.0,False,1,60,True
